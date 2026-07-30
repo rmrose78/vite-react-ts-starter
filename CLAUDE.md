@@ -3,12 +3,12 @@
 A frontend starter template (Vite + React + TypeScript). Read this before
 writing any code or making any decisions.
 
-Known state: this repo is mid-sanitization. It started as a snapshot of
-another project (rr-dev) and still has some of that project's branding
-and a couple of real bugs left in it — see
-`docs/handoff/<date>-fe-starter-modernization.md` for the full scoped
-list before assuming anything below matches the current `src/`/
-`package.json` state exactly.
+Known state: the sanitization pass described in
+`docs/handoff/2026-07-29-fe-starter-modernization.md` is complete —
+rr-dev branding is gone, Tailwind is removed, the Jest config bug is
+fixed, and the accessibility/testing tooling below is wired up. See that
+doc for the full history if you need it, but `src/`/`package.json` now
+match what this file describes.
 
 ---
 
@@ -44,13 +44,10 @@ every pipeline skill checks it before deciding which flow(s) to follow.
 - Build: `npm run build`
 - Format: `npm run format`
 - Full pre-commit gate (build + lint + test): `npm run precommit`
-  (add this script once it exists — see the handoff doc)
 
 ## Critical Rules
 - Never commit `.env` or `.env.local`
-- SCSS modules only — no Tailwind, no inline styles. (This starter
-  shipped with Tailwind wired up but unused; the handoff doc covers
-  removing it.)
+- SCSS modules only — no Tailwind, no inline styles
 - Frontend conventions (component structure, SCSS modules, TypeScript
   rules, folder layout) are canonical in
   `.claude/skills/4-tdd/fe-standards.md` — read that before writing any
@@ -99,13 +96,10 @@ eventually full-stack) project rather than shipped as-is.
 
 ## Current Priority
 
-Finish the sanitization pass described in
-`docs/handoff/<date>-fe-starter-modernization.md`: remove leftover
-branding from the snapshot this repo started as, remove Tailwind, fix
-the known Jest config bug, and add the accessibility/testing tooling
-this CLAUDE.md already assumes exists. Until that lands, treat the
-`.claude/` workflow in this repo as ready, but the application code
-(`src/`, `package.json`) as a work in progress.
+The sanitization pass is done — this is now a clean scaffold. Next
+priority is real feature work: pick a design direction (see the `Docs`
+section below) and start building out `src/components/{layout,sections,ui}/`
+through the standard pipeline.
 
 ---
 
