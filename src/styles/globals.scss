@@ -1,8 +1,6 @@
 @use '@/styles/_variables.scss' as *;
 @use '@/styles/_mixins.scss' as *;
 
-@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&display=swap');
-
 *,
 *::before,
 *::after {
@@ -17,8 +15,8 @@ html {
 }
 
 body {
-  background-color: $navy;
-  color: $white;
+  background-color: $color-bg;
+  color: $color-fg;
   font-family: $font-body;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
@@ -59,11 +57,11 @@ canvas {
 }
 
 :focus-visible {
-  outline: 2px solid $electric-blue;
+  outline: 2px solid $color-accent;
   outline-offset: 3px;
 }
 
 ::selection {
-  background: $electric-blue;
-  color: $navy;
+  background: $color-accent;
+  color: $color-bg;
 }
