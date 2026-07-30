@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "format": "prettier --write src/**/*.{ts,tsx,scss}",
     "test": "jest",
-    "test:watch": "jest --watch"
+    "test:watch": "jest --watch",
+    "test:a11y": "playwright test",
+    "lighthouse:a11y": "lighthouse http://localhost:5173 --only-categories=accessibility --output=html --output-path=./lighthouse-a11y-report.html --chrome-flags='--headless' --view"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.1.15",
@@ -21,6 +23,7 @@
     "sass": "^1.100.0"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.12.1",
     "@eslint/js": "^10.0.1",
     "@testing-library/jest-dom": "^7.0.0",
     "@testing-library/react": "^16.3.2",
@@ -30,6 +33,7 @@
     "@types/node": "^26.1.2",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
+    "@playwright/test": "^1.62.1",
     "@vitejs/plugin-react": "^6.0.1",
     "eslint": "^10.8.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",
@@ -40,6 +44,7 @@
     "jest": "^30.4.2",
     "jest-axe": "^11.0.0",
     "jest-environment-jsdom": "^30.4.1",
+    "lighthouse": "^13.4.1",
     "prettier": "^3.8.3",
     "ts-jest": "^29.4.12",
     "typescript": "~6.0.3",
