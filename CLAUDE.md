@@ -95,6 +95,9 @@ every pipeline skill checks it before deciding which flow(s) to follow.
 - Prefer code + a one-line rationale over prose explanations
 - Long or multi-section output goes in an Artifact so it's editable
   section by section
+- Any summary reporting a commit, push, or opened/updated PR ends with
+  the actual PR URL — not just a reference to "the PR" — so the developer
+  has something to click straight to the code changes
 
 ---
 
