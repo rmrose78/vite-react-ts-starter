@@ -16,10 +16,11 @@ match what this file describes.
 
 **This project is frontend-only. It has no backend.** Skills in
 `.claude/skills/` that have a backend-specific flow or file
-(`4-tdd/SKILL.md`'s backend flow, `4-tdd/pytest-backend-standards.md`)
-exist so this template stays useful if a backend gets added later — they
-do not apply right now. Don't ask backend discovery questions, don't run
-backend test standards, don't expect a `backend/` directory to exist.
+(`4-tdd/SKILL.md`'s backend flow, `4-tdd/be-standards.md`,
+`4-tdd/pytest-backend-standards.md`, `pytest-fix/SKILL.md`) exist so this
+template stays useful if a backend gets added later — they do not apply
+right now. Don't read them, don't ask backend discovery questions, don't
+run backend test standards, don't expect a `backend/` directory to exist.
 
 If this ever becomes a full-stack project, update this section first —
 every pipeline skill checks it before deciding which flow(s) to follow.
@@ -58,6 +59,16 @@ every pipeline skill checks it before deciding which flow(s) to follow.
 - Any new text/background color pairing gets checked against a
   contrast-ratio utility before shipping — 4.5:1 normal text, 3:1 large
   text/interactive elements. Don't eyeball contrast
+- Testability is a design constraint, not just a test-writing habit: keep
+  decision logic separate from I/O and side effects (HTTP calls,
+  animation/timer calls) so the core logic can be unit-tested without
+  heavy mocking. This doesn't restrict what can be built — but if an
+  implementation choice would make a feature only testable via expensive
+  or brittle means (or not testable at all), flag that to the developer
+  before building it that way, don't silently skip the test. See
+  `fe-standards.md`'s Framer Motion section for a concrete frontend
+  pattern, and `4-tdd/be-standards.md`'s equivalent for the backend one
+  once this project has a backend
 - Run tests before every commit
 - Never run Playwright visual verification automatically — always ask
   first, or wait to be explicitly told to run it
@@ -105,6 +116,8 @@ through the standard pipeline.
 
 ## Docs
 
+- Forking this template for a new project? Run through
+  `docs/reference/project-setup-checklist.md` before calling it launched
 - Design direction (palette, typography, spacing, component feel) →
   `docs/reference/design-direction.md` (create this once a real design
   direction is chosen — don't invent one silently)
