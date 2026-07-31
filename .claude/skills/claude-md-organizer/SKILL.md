@@ -46,7 +46,8 @@ differs in wording/specifics, that's expected, not drift):
 - `2-to-prd/` — turns a discovery interview into a PRD
 - `3-to-issues/` — breaks a PRD into vertical-slice GitHub issues
 - `4-tdd/` — implements one issue via TDD; must contain `SKILL.md`,
-  `fe-standards.md`, `a11y-checklist.md`, `pre-commit.md`, and — only if
+  `fe-standards.md`, `fe-testing-patterns.md`, `a11y-checklist.md`,
+  `pre-commit.md`, and — only if
   this project has or will have a backend — `be-standards.md`
 - `shared/confidence-gate.md` — the confidence-check pattern the pipeline
   skills share

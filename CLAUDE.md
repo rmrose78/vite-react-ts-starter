@@ -26,7 +26,7 @@ If this ever becomes a full-stack project, update this section first —
 every pipeline skill checks it before deciding which flow(s) to follow.
 
 ## Skill Shortcuts
-- "write tests for <file>" → read `.claude/skills/4-tdd/fe-standards.md`
+- "write tests for <file>" → read `.claude/skills/4-tdd/fe-testing-patterns.md`
   and `.claude/skills/4-tdd/a11y-checklist.md`, then write Jest + RTL +
   jest-axe tests for that component
 - "run visual check" / "run playwright" → read
@@ -66,9 +66,9 @@ every pipeline skill checks it before deciding which flow(s) to follow.
   implementation choice would make a feature only testable via expensive
   or brittle means (or not testable at all), flag that to the developer
   before building it that way, don't silently skip the test. See
-  `fe-standards.md`'s Framer Motion section for a concrete frontend
-  pattern, and `4-tdd/be-standards.md`'s equivalent for the backend one
-  once this project has a backend
+  `4-tdd/fe-testing-patterns.md`'s stateful-async section for a concrete
+  frontend pattern, and `4-tdd/be-standards.md`'s equivalent for the
+  backend one once this project has a backend
 - Run tests before every commit
 - Never run Playwright visual verification automatically — always ask
   first, or wait to be explicitly told to run it
@@ -124,6 +124,8 @@ through the standard pipeline.
 - Tech stack → `docs/reference/tech-stack.md`
 - Frontend conventions, SCSS architecture, folder structure →
   `.claude/skills/4-tdd/fe-standards.md`
+- Frontend testing patterns (red-green, stateful-async testability) →
+  `.claude/skills/4-tdd/fe-testing-patterns.md`
 - Accessibility checklist → `.claude/skills/4-tdd/a11y-checklist.md`
 - Cross-project handoffs → `docs/handoff/` — check for pending handoff
   docs from sibling projects before starting new work

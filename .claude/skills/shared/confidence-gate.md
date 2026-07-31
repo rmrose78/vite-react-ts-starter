@@ -25,7 +25,7 @@ interview.
 
 ## Cap — 5 extra rounds
 
-Mirrors the cap in `4-tdd/visual-verification.md` and `visual-check/SKILL.md`.
+Mirrors the cap in `visual-check/SKILL.md`.
 If still under 95% after 5 rounds of extra questions, stop looping:
 
 - State the remaining assumptions explicitly, tagged `ASSUMED`.

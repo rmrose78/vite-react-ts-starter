@@ -40,11 +40,9 @@ other, for the same issue.
 
 ## Rules
 - ONE issue per session
-- **Never run `git commit` (or stage/commit anything) in this skill, period.**
-  Passing tests and a completed pre-commit checklist mean the change is
-  *ready* to commit, not that it should be committed. Only commit if the
-  developer explicitly says so in this session — always end the completion
-  report with a "ready for commit" status instead of committing
+- Commit/PR permissions follow CLAUDE.md's pipeline rule (Critical Rules) —
+  this skill never runs `git commit` itself; always end the completion
+  report with a "ready for commit" status instead
 - Never commit without running pre-commit.md checklist (once the developer
   does ask for a commit)
 - Frontend work: act as UI/UX engineer — produce modern, accessible,
@@ -89,7 +87,8 @@ other, for the same issue.
 1. READ    — read fe-standards.md before writing any component
 2. BUILD   — create component following fe-standards.md
 3. A11Y    — run through a11y-checklist.md before writing tests
-4. TEST    — write test against the real component
+4. TEST    — write test against the real component, per
+   fe-testing-patterns.md's red-green discipline
 5. FORCE RED — break something to confirm test can fail
 6. RESTORE — fix back to correct
 7. VERIFY GREEN — confirm test passes

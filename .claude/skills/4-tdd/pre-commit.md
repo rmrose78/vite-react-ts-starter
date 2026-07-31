@@ -64,11 +64,5 @@ CLAUDE.md's stack declaration first.
       `feat: <what>` or `fix: <what>` or `chore: <what>`
 - [ ] Only files related to this issue are staged
 - [ ] Branch is up to date with its base branch
-- [ ] Once the developer explicitly asks for a commit, committing
-      (including multiple commits to structure a solution into a logical
-      sequence) and opening the PR do not need per-step permission — the
-      review gate is the PR itself, which the developer reviews as a
-      whole
-- [ ] Never merge without the developer's explicit go-ahead for that
-      specific PR — a blanket earlier "looks good" does not count as
-      approval of a PR that didn't exist yet when they said it
+- [ ] Commit/PR/merge permissions follow CLAUDE.md's pipeline rule (Critical
+      Rules) — don't restate it here, just follow it
