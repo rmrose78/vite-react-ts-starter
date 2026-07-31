@@ -1,17 +1,28 @@
 // Colors
-$navy: #040d1a;
-$electric-blue: #38bdf8;
-$teal: #64e4c8;
-$white: #ffffff;
-$gray-400: #94a3b8;
-$gray-600: #475569;
-$gray-800: #1e293b;
-$gray-900: #0f172a;
+// placeholder — replace with your own palette
+$color-bg: #14161a;
+$color-fg: #f5f5f5;
+$color-accent: #8b96a6;
+$color-gray-400: #9aa1ac;
+$color-gray-600: #4b5563;
+$color-gray-800: #1f232b;
+$color-gray-900: #0d0f13;
 
 // Fonts
-$font-heading: 'Syne', sans-serif;
-$font-mono: 'DM Mono', monospace;
-$font-body: 'DM Sans', sans-serif;
+// placeholder — system font stack. Swap in custom fonts by adding a
+// @font-face or Google Fonts @import in globals.scss and updating these.
+$font-heading:
+  system-ui,
+  -apple-system,
+  'Segoe UI',
+  sans-serif;
+$font-mono:
+  ui-monospace,
+  SFMono-Regular,
+  Menlo,
+  Consolas,
+  monospace;
+$font-body: $font-heading;
 
 // Spacing
 $section-px-mobile: 1.25rem;

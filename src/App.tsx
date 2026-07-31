@@ -1,7 +1,8 @@
 function App() {
   return (
     <main>
-      <h1>rr.dev</h1>
+      {/* placeholder — replace with your own content */}
+      <h1>Starter</h1>
     </main>
   )
 }
